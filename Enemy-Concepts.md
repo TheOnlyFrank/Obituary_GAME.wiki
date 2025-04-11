@@ -1,4 +1,4 @@
-# The creation of our Bad Guys
+# The creation of John of Steel
 
 ***
 
