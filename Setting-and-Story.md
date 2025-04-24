@@ -1,8 +1,7 @@
 # What is the Setting?
 
 ***
-
-Crashed colony ship on a snowy wasteland planet.....
+The overall setting for the game is a crashed colony ship on an desolate, snowy wasteland of a planet. The game is split into two two parts - The crashed colony ship, and a long abandoned research outpost.
 
 
 # What is the Story?
