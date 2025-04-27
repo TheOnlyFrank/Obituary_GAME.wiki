@@ -23,6 +23,7 @@ The game is split into 3 separate sections:
 Each section has their own distinct style and atmosphere, making them different in tone, and giving the player a new environment to play around in, rather being stuck in samey-looking halls for the whole game. 
 
 **_The Colony Ship_**
+
 The colony Ship is where the game starts, and where the player will spend the first chunk of their experience. This section is split further into 2 different styles.
 The first is the upper level. This is inspired by 80's sci-fi, specifically films such as Alien, with an emphasis on "chunky tech". Lots of buttons and crt screens. Other influences come from anime such as Evangelion and Cowboy Be-bop, and videos games such as Alien: Isolation and the System Shock remake. This upper level should have a futuristic and "clean" feeling, with the main colour pallete being white, greys and blues. 
 The upper level should give off an almost artifical and sterile feeling, not dissimilar to a hospital. 
@@ -37,12 +38,14 @@ The underhalls, or maintenace deck of the ship should have a different feeling. 
 ![d946062f90146a05ce1e6a5915b5a602](https://github.com/user-attachments/assets/c9810182-a459-4d65-9884-b44f7148d805)
 
 **_The Outside_**
+
 This is the second section, however it is quite small, serving as a small breather into between we you just came from, and where you are headed. In this section, the player steps out into the snowy wasteland of the planet, and walks towards the research station. There are no enemies in this section, serving a short breather for the player. 
 The area is covered in snow, and has trees along the edges. A think fog/ blizzard covers the area around the player lowering their visbility. 
 
 ![sh2j](https://github.com/user-attachments/assets/50cdf377-6188-4453-b3f7-4ebca33e103a)
 
 **_The Research Base_**
+
 The third and final section of the game is the abandoned research base. This sheds the 80's retro-futuristic style, and goes for something much older. This section is meant to feel very old and untouched - something forgotten - compared to the futuristic feeling of the Colony Ship. 
 The environment should feel rusty, grimy and industrial, like it's falling apart - inspired by Silent Hill's otherworld and SIGNALIS' Nowhere.
 The technology - if any is present in this base - while maintaining that crt look - should be distinct from that of the Colony Ship, looking less sleek - old, function over form. This should feel geniunely like a place that has been abandoned, and has been left to rot over several decades, or longer. 
