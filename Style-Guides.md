@@ -7,13 +7,10 @@
 
 # Characters/Objects Style Guide
 
-***
 
 ...
 
 # Environment Style Guide
-
-
 
 The game is split into 3 separate sections:
 - The Colony Ship
