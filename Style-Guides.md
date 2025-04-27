@@ -1,4 +1,4 @@
-# Text Style Guide
+# Texture Style Guide
 
 ***
 
