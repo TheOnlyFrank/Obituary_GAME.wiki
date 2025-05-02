@@ -18,6 +18,7 @@ The final weapon goes with the revolver design, as it looked the nicest - with a
 **Variations**
 ![items](https://github.com/user-attachments/assets/d498c524-acf0-42b9-9664-02e4ef15403c)
 
+
 **Final Design**
 ![items (1)](https://github.com/user-attachments/assets/7ed99e29-f4f3-498c-8085-6571c3ff6d0c)
 
@@ -39,6 +40,7 @@ The folding design made it feel old and outdated, which was the idea, and what t
 
 **Variations**
 ![items (2)](https://github.com/user-attachments/assets/c0552ad1-883d-4b0d-acf4-78b02f67c9ce)
+
 
 **Final Design**
 ![items (3)](https://github.com/user-attachments/assets/45604bf3-a46e-4bb5-a9e6-0e34ae597c36)
