@@ -34,5 +34,8 @@ The character's face was sketched out with the intention of having a serious loo
 **Turn Around**
 ![Turnaround](https://github.com/user-attachments/assets/1ba87c05-e0e9-4f17-8f07-551570c18605)
 
+**Model**
+![John_Complete_Turnaround](https://github.com/user-attachments/assets/4fd8e934-30e3-4824-aa55-e3af457bbaea)
 
-
+**Model Rigged**
+![John_Complete_Turnaround_Bones](https://github.com/user-attachments/assets/9e81aa74-19a7-40e9-b6a5-472a4c033c78)
