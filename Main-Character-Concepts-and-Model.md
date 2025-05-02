@@ -11,7 +11,6 @@ The two main (and biggest) inspirations for the suit came from the Vault Suit fr
 
 ![Morgan_Yu](https://github.com/user-attachments/assets/7ca0ebcc-1aaa-43cf-abf1-6fec7982efa1)
 
-***
 **Vault Suit | Fallout 1 (1997), Fallout 3 (2008) & Fallout 4 (2015)**
 ![Vault_Suits](https://github.com/user-attachments/assets/46d4f7fe-caf7-4bbd-b5f8-4d26c790d180)
 
