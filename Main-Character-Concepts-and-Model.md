@@ -7,6 +7,7 @@ The first step in creating our main character was trying to design a their cloth
 The two main (and biggest) inspirations for the suit came from the Vault Suit from the Fallout series, and Morgan Yu's Transtar suit from Prey (2017). Designing the suit, something [mostly] skintight felt like the best direction to go. However a baggier suit was also sketched, although that felt too out of place, considering the setting and the retro futuristic style of the first level.
 
 
+
 **Transtar Suit | Prey (2017)**
 
 ![Morgan_Yu](https://github.com/user-attachments/assets/7ca0ebcc-1aaa-43cf-abf1-6fec7982efa1)
@@ -21,7 +22,7 @@ The final suit was designed with the use for cryosleep in mind - something that 
 The character's face was sketched out with the intention of having a serious look to him. His face changed slightly with the different variations - a softer look was tried, however the more serious, or "stoic" look was chosen over the others. The messy hair/ mullet was inspired by the protgonist of Metal Gear Solid 3 (2004), Naked Snake.
 
 
-**Sketches **
+**Sketches**
 ![Sketches](https://github.com/user-attachments/assets/b1ba13d8-4ec0-48e4-a273-7f5fad35664a)
 
 
