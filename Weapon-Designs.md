@@ -30,6 +30,7 @@ The idea was to create a shotgun that looked, and felt very old, comparative to 
 A few different designed were sketched out, however they felt a bit too samey. Inspiration was taken from the Burgess Folding shotgun, and the folding shotgun in GloomWood (2022). After some further research, it was also found that variants of the folding shotgun also exist in pump-action form. 
 
 Burgess Folding Shotgun
+
 ![folded](https://github.com/user-attachments/assets/7ec9bec1-dd28-4e54-9cd5-29ae7af46b74)
 
 
