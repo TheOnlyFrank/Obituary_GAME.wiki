@@ -19,7 +19,8 @@ The Inventory is designed to look like the interface of an old computer terminal
 
 There are 4 areas of the inventory that are meant to resemble screens, one in the middle to display items that you are currently hovering over, or that you have selected, one in the bottom left that displays which weapon you currently have equipped. In the middle bottom, there is a "screen" which displays text, depending on the item you have selected, or are hovering over - this text is meant to be the name of the item, and some flavour text. In the bottom right, is the display showing the health of the character. 
 
-The health display is on a _______ canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value.  
+The health display is on a _______ canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. 
+
 
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
 
