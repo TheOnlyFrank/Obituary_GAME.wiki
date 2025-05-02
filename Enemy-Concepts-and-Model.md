@@ -12,10 +12,10 @@ Their coulour palette went through different variations, however a rusty beige a
 
 The Men of Iron are meant to tower over the player, giving them a menacing and scary feel - encouraging players to choose not to fight and instead run away. This is also reflected in their slow speed when approaching the character, and long wind-up in their attack animation. Their presence is meant to instill fear in the player. 
 
-***
+
 **Variations**
 ![MoI_Variations](https://github.com/user-attachments/assets/bb678b04-4903-4a0d-9ba4-e0ecdd95180a)
 
-***
+
 **Turn Around**
 ![MoI_Turnaround](https://github.com/user-attachments/assets/509d2987-60ff-45ea-8d11-83d57fbe0af2)
