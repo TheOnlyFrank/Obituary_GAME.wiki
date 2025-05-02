@@ -15,10 +15,10 @@ The second was to design it as a straight forward pistol, maintaining the sleek 
 Ultimately, the latter was chosen, as it fit better with the style. The tool felt too clunky, and out of place for the setting. 
 The final weapon goes with the revolver design, as it looked the nicest - with a rounded, shiny metal body. The revolver has a small size. 
 
-Variations
+**Variations**
 ![items](https://github.com/user-attachments/assets/d498c524-acf0-42b9-9664-02e4ef15403c)
 
-Final Design
+**Final Design**
 ![items (1)](https://github.com/user-attachments/assets/7ed99e29-f4f3-498c-8085-6571c3ff6d0c)
 
 ***
@@ -29,7 +29,7 @@ The Shotgun is intended to be found in the second half of the game - the Researc
 The idea was to create a shotgun that looked, and felt very old, comparative to the pistol. 
 A few different designed were sketched out, however they felt a bit too samey. Inspiration was taken from the Burgess Folding shotgun, and the folding shotgun in GloomWood (2022). After some further research, it was also found that variants of the folding shotgun also exist in pump-action form. 
 
-Burgess Folding Shotgun
+**Burgess Folding Shotgun**
 
 ![folded](https://github.com/user-attachments/assets/7ec9bec1-dd28-4e54-9cd5-29ae7af46b74)
 
@@ -37,9 +37,9 @@ Burgess Folding Shotgun
 The folding design made it feel old and outdated, which was the idea, and what the design was going for, but despite it's old nature, it is a reliable weapon. Adding a wooden stock and pump to it also helped make it feel older. 
  
 
-Variations
+**Variations**
 ![items (2)](https://github.com/user-attachments/assets/c0552ad1-883d-4b0d-acf4-78b02f67c9ce)
 
-Final Design
+**Final Design**
 ![items (3)](https://github.com/user-attachments/assets/45604bf3-a46e-4bb5-a9e6-0e34ae597c36)
 
