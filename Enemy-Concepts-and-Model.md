@@ -19,3 +19,9 @@ The Men of Iron are meant to tower over the player, giving them a menacing and s
 
 **Turn Around**
 ![MoI_Turnaround](https://github.com/user-attachments/assets/509d2987-60ff-45ea-8d11-83d57fbe0af2)
+
+**Model**
+![Enemy_Complete_Turnaround](https://github.com/user-attachments/assets/53389526-6580-4847-ace8-bfc5861eb2b0)
+
+**Model Rigged**
+![Enemy_Complete_Turnaround_Bones](https://github.com/user-attachments/assets/75ca455d-3700-4147-825b-141209803e6e)
