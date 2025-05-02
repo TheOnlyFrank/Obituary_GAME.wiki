@@ -10,6 +10,21 @@
 
 ...
 
+# UI Style Guide
+All elements of the UI are made on a 384x216 canvas, ad once completed, upscaled to 1920x1080 to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
+
+The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been depressed. 
+
+![items (4)](https://github.com/user-attachments/assets/5a09ecbe-5a24-47cd-97f1-14c56a2264d4) ![items (5)](https://github.com/user-attachments/assets/8bad8024-c4f8-488f-a90f-c4a5405ef085)
+
+
+Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
+
+Selection sprites are done on a canvas of 32x32, to fit onto the "buttons". which serve as the inventory slots. 
+
+...
+
+
 # Environment Style Guide
 
 The game is split into 3 separate sections:
