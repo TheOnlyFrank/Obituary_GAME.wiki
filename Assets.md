@@ -30,9 +30,9 @@ Items that are necessary to open doors as well as progress through the level to 
 An electrical box that has malfunctioned that the player will need to fix in the first room to enter the entirety of the ship. Wire Puzzle ensues.  
 
 
-- Working Stairs (Teleporter)
+- **Working Stairs (Teleporter)**  
 Player steps onto floor of stairs and they can teleported between the two levels of the ship.  
 
 
-- Hole in the Floor in Locker Room (Teleporter)
+- **Hole in the Floor in Locker Room (Teleporter)**  
 Due to crash, there is a big hole in the middle of the Locker Room. A teleporter that just drops you in the room directly below it, the Engine Room.  
