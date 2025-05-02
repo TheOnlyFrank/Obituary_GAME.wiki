@@ -22,6 +22,7 @@ The final suit was designed with the use for cryosleep in mind - something that 
 The character's face was sketched out with the intention of having a serious look to him. His face changed slightly with the different variations - a softer look was tried, however the more serious, or "stoic" look was chosen over the others. The messy hair/ mullet was inspired by the protgonist of Metal Gear Solid 3 (2004), Naked Snake.
 
 
+
 **Sketches**
 ![Sketches](https://github.com/user-attachments/assets/b1ba13d8-4ec0-48e4-a273-7f5fad35664a)
 
