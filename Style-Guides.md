@@ -17,6 +17,7 @@ The Inventory is designed to look like the interface of an old computer terminal
 
 ![items (4)](https://github.com/user-attachments/assets/5a09ecbe-5a24-47cd-97f1-14c56a2264d4) ![items (5)](https://github.com/user-attachments/assets/8bad8024-c4f8-488f-a90f-c4a5405ef085)
 
+There are 4 areas of the inventory that are meant to resemble screens, one in the middle to display items that you are currently hovering over, or that you have selected, one in the bottom left that displays which weapon you currently have equipped. In the middle bottom, there is a "screen" which displays text, depending on the item you have selected, or are hovering over - this text is meant to be the name of the item, and some flavour text. In the bottom right, is the display showing the health of the character. 
 
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
 
