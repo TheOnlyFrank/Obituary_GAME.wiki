@@ -25,3 +25,19 @@ Final Design
 
 # Shotgun #
 
+The Shotgun is intended to be found in the second half of the game - the Research Base. The main thing that had to be kept ion mind when designing this weapon was that the research base was abandoned and _very_ old. This is a location that has not been inhabited by human life for many, many years. 
+The idea was to create a shotgun that looked, and felt very old, comparative to the pistol. 
+A few different designed were sketched out, however they felt a bit too samey. Inspiration was taken from the Burgess Folding shotgun, and the folding shotgun in GloomWood (2022). After some further research, it was also found that variants of the folding shotgun also exist in pump-action form. 
+
+![folded](https://github.com/user-attachments/assets/7ec9bec1-dd28-4e54-9cd5-29ae7af46b74)
+
+
+The folding design made it feel old and outdated, which was the idea, and what the design was going for, but despite it's old nature, it is a reliable weapon. Adding a wooden stock and pump to it also helped make it feel older. 
+ 
+
+Variations
+![items (2)](https://github.com/user-attachments/assets/c0552ad1-883d-4b0d-acf4-78b02f67c9ce)
+
+Final Design
+![items (3)](https://github.com/user-attachments/assets/45604bf3-a46e-4bb5-a9e6-0e34ae597c36)
+
