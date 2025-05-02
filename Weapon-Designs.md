@@ -1,0 +1,14 @@
+# Crowbar #
+
+***
+
+
+
+# Pistol #
+
+***
+
+
+# Shotgun #
+
+***
