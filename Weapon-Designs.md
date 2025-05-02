@@ -35,7 +35,7 @@ A few different designed were sketched out, however they felt a bit too samey. I
 ![folded](https://github.com/user-attachments/assets/7ec9bec1-dd28-4e54-9cd5-29ae7af46b74)
 
 
-The folding design made it feel old and outdated, which was the idea, and what the design was going for, but despite it's old nature, it is a reliable weapon. Adding a wooden stock and pump to it also helped make it feel older. 
+The folding design made it feel old and outdated, which what the design was going for, but despite it's old nature it is a reliable weapon. Adding a wooden stock and pump instead of plastic or more metal to it also helped make it feel older. 
  
 
 **Variations**
