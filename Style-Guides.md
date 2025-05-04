@@ -22,7 +22,6 @@ There are 4 areas of the inventory that are meant to resemble screens, one in th
 ![2  FINE](https://github.com/user-attachments/assets/303fcd35-44a0-4d24-b2ba-940ec3c33ccb) ![3  CAUTION](https://github.com/user-attachments/assets/afa769e1-d3f6-435b-82e4-9fa0db485d44) ![4  DANGER](https://github.com/user-attachments/assets/dc84f094-3232-4a47-819a-0e063352356a)
 
 
-
 The health display is on a 54x50 canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. 
 
 
