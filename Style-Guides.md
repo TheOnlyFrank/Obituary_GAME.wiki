@@ -13,7 +13,7 @@ Obituary employs low-resolution/ pixelated textures paired with the low-poly loo
 ...
 
 # UI Style Guide
-All elements of the UI are made on a 384x216 canvas, ad once completed, upscaled to 1920x1080 to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
+All elements of the UI are made on a 384x216 canvas, and once completed, upscaled to a 1920x1080 canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
 
 The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been depressed. 
 
