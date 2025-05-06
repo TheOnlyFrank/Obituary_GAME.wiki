@@ -1,5 +1,7 @@
 # Texture Style Guide
+Obituary employs low-resolution/ pixelated textures paired with the low-poly look of the game. Similar to many games on the Playstation 1, character models will use 256x256 for their textures. 
 
+![22wtocgqyjid1](https://github.com/user-attachments/assets/cf9a4853-2355-49d4-921d-bcfe9ce47c0e) ![HarryMason](https://github.com/user-attachments/assets/b781690d-842b-4840-9991-35716c5bad09)
 
 
 ***
@@ -55,8 +57,7 @@ The upper level should give off an almost artifical and sterile feeling, not dis
 
 The underhalls, or maintenace deck of the ship should have a different feeling. Inspired by the halls of the USG Ishimura from Dead Space and the engineering deck of the Nostromo from ALIEN, this deck should feel dark and dingy, as if something could be lurking around the corner. There should be exposed pipes, valves and wires, and the colours of this portion of the ship being greys. This should give off a different kind of horror/ fear that the upper level does. Reminiscent of the inside of a submarine, while still maintaining that 80's Retro Sci-fi feeling. 
 
-![hq720](https://github.com/user-attachments/assets/b7b5380c-2487-423d-a241-5da4247a1aac)
-![d946062f90146a05ce1e6a5915b5a602](https://github.com/user-attachments/assets/c9810182-a459-4d65-9884-b44f7148d805)
+![d946062f90146a05ce1e6a5915b5a602](https://github.com/user-attachments/assets/c9810182-a459-4d65-9884-b44f7148d805) ![hq720](https://github.com/user-attachments/assets/b7b5380c-2487-423d-a241-5da4247a1aac)
 
 ***
 
@@ -75,8 +76,7 @@ The third and final section of the game is the abandoned research base. This she
 The environment should feel rusty, grimy and industrial, like it's falling apart - inspired by Silent Hill's otherworld and SIGNALIS' Nowhere.
 The technology - if any is present in this base - while maintaining that crt look - should be distinct from that of the Colony Ship, looking less sleek - old, function over form. This should feel geniunely like a place that has been abandoned, and has been left to rot over several decades, or longer. 
 
-![pishbfxtqyr81](https://github.com/user-attachments/assets/e8a1132f-69ed-423d-bfa5-5449c9b7124a)
-![e6s17gxtqyr81](https://github.com/user-attachments/assets/cb36585d-f192-4087-ab60-509598f9286a)
+![pishbfxtqyr81](https://github.com/user-attachments/assets/e8a1132f-69ed-423d-bfa5-5449c9b7124a) ![e6s17gxtqyr81](https://github.com/user-attachments/assets/cb36585d-f192-4087-ab60-509598f9286a)
 ![signalis-nowhere-door](https://github.com/user-attachments/assets/3edaf92f-46db-43a1-8ff1-b9991d22dc75)
 
 
