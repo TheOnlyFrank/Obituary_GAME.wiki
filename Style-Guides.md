@@ -4,7 +4,7 @@ Obituary employs low-resolution/ pixelated textures paired with the low-poly loo
 ![22wtocgqyjid1](https://github.com/user-attachments/assets/cf9a4853-2355-49d4-921d-bcfe9ce47c0e) ![HarryMason](https://github.com/user-attachments/assets/b781690d-842b-4840-9991-35716c5bad09)
 
 
-***
+
 
 ...
 # Characters/Objects Style Guide
