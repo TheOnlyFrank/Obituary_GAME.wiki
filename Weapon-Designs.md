@@ -1,9 +1,13 @@
 # Crowbar #
 
+
+**3D Model**
+
+![Crowbar](https://github.com/user-attachments/assets/bc32aa3e-cd57-4fda-ab72-c6faf867861b)
+
+
+
 ***
-
-
-
 
 # Pistol #
 
@@ -21,6 +25,11 @@ The final weapon goes with the revolver design, as it looked the nicest - with a
 
 **Final Design**
 ![items (1)](https://github.com/user-attachments/assets/7ed99e29-f4f3-498c-8085-6571c3ff6d0c)
+
+
+**3D Model**
+![Revolver](https://github.com/user-attachments/assets/4c011bb3-fdde-46e6-a986-552b2bb4225e)
+
 
 ***
 
