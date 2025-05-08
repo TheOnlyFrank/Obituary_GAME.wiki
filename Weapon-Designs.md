@@ -35,7 +35,7 @@ The final weapon goes with the revolver design, as it looked the nicest - with a
 
 # Shotgun #
 
-The Shotgun is intended to be found in the second half of the game - the Research Base. The main thing that had to be kept ion mind when designing this weapon was that the research base was abandoned and _very_ old. This is a location that has not been inhabited by human life for many, many years. 
+The Shotgun is intended to be found in the second half of the game - the Research Base. The main thing that had to be kept in mind when designing this weapon was that the research base was abandoned and _very_ old. This is a location that has not been inhabited by human life for many, many years. 
 The idea was to create a shotgun that looked, and felt very old, comparative to the pistol. 
 A few different designed were sketched out, however they felt a bit too samey. Inspiration was taken from the Burgess Folding shotgun, and the folding shotgun in GloomWood (2022). After some further research, it was also found that variants of the folding shotgun also exist in pump-action form. 
 
