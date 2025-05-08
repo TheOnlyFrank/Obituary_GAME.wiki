@@ -45,3 +45,7 @@ The folding design made it feel old and outdated, which what the design was goin
 **Final Design**
 ![items (3)](https://github.com/user-attachments/assets/45604bf3-a46e-4bb5-a9e6-0e34ae597c36)
 
+**3D Model**
+![Shotgun_Turnaround](https://github.com/user-attachments/assets/616e8ef2-95e1-45cf-8068-78af882301a9)
+
+
