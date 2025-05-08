@@ -15,6 +15,8 @@ Obituary employs low-resolution/ pixelated textures paired with the low-poly loo
 # UI Style Guide
 All elements of the UI are made on a 384x216 canvas, and once completed, upscaled to a 1920x1080 canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
 
+![Reg](https://github.com/user-attachments/assets/ee44ca8c-7488-407f-87a9-2dd54d105640)
+
 The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been depressed. 
 
 ![items (4)](https://github.com/user-attachments/assets/5a09ecbe-5a24-47cd-97f1-14c56a2264d4) ![items (5)](https://github.com/user-attachments/assets/8bad8024-c4f8-488f-a90f-c4a5405ef085)
@@ -29,7 +31,15 @@ The health display is on a 54x50 canvas, and displays the health of the characte
 
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
 
-Selection sprites are done on a canvas of 32x32, to fit onto the "buttons". which serve as the inventory slots. 
+* Selection sprites are done on a canvas of 32x32px, to fit onto the "buttons". which serve as the inventory slots. 
+* Display sprites are done on a 158x116px canvas, fitting onto the middle display screen. When making the display sprites, it is important to not stray too close to the corners, as piece will be cut off when "displayed" on the screen.
+* Equip sprites are dones on a 54x50px canvas. As with the Display sprites, it is important to take caution of the corners.
+
+
+Dialogue boxes follow the same philosophy as the inventory screen, where it is meant to look like another screen. The dialogue box is 174x60px, drawn on a 384x216 canvas, upscaled to 1920x1080, to fit with the rest of the sprites in the game. 
+
+![dialogue box](https://github.com/user-attachments/assets/2bac46f1-6e3c-4cb7-a20c-10924e522b68)
+
 
 ...
 
