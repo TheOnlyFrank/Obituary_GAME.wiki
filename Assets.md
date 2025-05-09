@@ -6,7 +6,7 @@
 Who the Player will be controlling. Can move with WASD and run holding Left-Shift. Moving the mouse determines which way the Player is looking.  
 
 
-- **Evil John Obituary (to be replaced with The Men of Iron (Robot)**  
+- **The Men of Iron**  
 The main enemy for this level. Meant to be a working robot on the ship that has been malfunctioned, so now wants the Player dead. AI made to detect you from a distance and essentially hunt you down.  
 
 
