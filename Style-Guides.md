@@ -5,6 +5,8 @@ This keeps the low-resolution art style of the game, keeping it easy for the art
  
 ![22wtocgqyjid1](https://github.com/user-attachments/assets/cf9a4853-2355-49d4-921d-bcfe9ce47c0e) ![HarryMason](https://github.com/user-attachments/assets/b781690d-842b-4840-9991-35716c5bad09)
 
+Textures for the environment will be __x__px. Colour and feel breakdowns are expanded in the _Environment Style Guide_ section. 
+
 
 
 
@@ -17,18 +19,24 @@ This keeps the low-resolution art style of the game, keeping it easy for the art
 # UI Style Guide
 All elements of the UI are made on a 384x216px canvas, and once completed, upscaled to a 1920x1080px canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
 
-![Reg](https://github.com/user-attachments/assets/ee44ca8c-7488-407f-87a9-2dd54d105640)
-
-The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been pressed down. 
+The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been pressed down. In the final stages of development, sound effects that sound like mechanical keyboard key presses will be implemented when going through each item slot (selecting, moving through), to further that feeling of using an old computer terminal.
 
 ![items (4)](https://github.com/user-attachments/assets/5a09ecbe-5a24-47cd-97f1-14c56a2264d4) ![items (5)](https://github.com/user-attachments/assets/8bad8024-c4f8-488f-a90f-c4a5405ef085)
 
 There are 4 areas of the inventory that are meant to resemble screens, one in the middle to display items that you are currently hovering over, or that you have selected, one in the bottom left that displays which weapon you currently have equipped. In the middle bottom, there is a "screen" which displays text, depending on the item you have selected, or are hovering over - this text is meant to be the name of the item, and some flavour text. In the bottom right, is the display showing the health of the character. 
 
+![Reg](https://github.com/user-attachments/assets/ee44ca8c-7488-407f-87a9-2dd54d105640)
+
+The health display is on a 54x50px canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. The player display gets more dishevelled the less health they have, which conveys that feeling of danger clearer to the player, conveying a sense of urgency to heal them, or find a healing item. This is also conveyed to the player through the colours used in the background of the portraits, with green being good, and red being bad. 
+The player has 3 stages of health.
+
+The first stage is FINE, where the player character is normal, and has sustained little to no damage.
+
+The second stage is CAUTION. The player has sustained some damage, and that is conveyed to the player through the player character bleeding through their nose, and through their closed eye. Their hair is slightly scuffed. 
+
+The third and final stage is DANGER. The player character is in critical condition, and won't be able to take much more damage before they die. This is conveyed to the player the "hanging", or downwards pointing head. They have a black eye, both eyes are closed as if they can't bring themself to open it anymore, and they are profusely bleeding from their nose a forehead. 
+
 ![2  FINE](https://github.com/user-attachments/assets/303fcd35-44a0-4d24-b2ba-940ec3c33ccb) ![3  CAUTION](https://github.com/user-attachments/assets/afa769e1-d3f6-435b-82e4-9fa0db485d44) ![4  DANGER](https://github.com/user-attachments/assets/dc84f094-3232-4a47-819a-0e063352356a)
-
-
-The health display is on a 54x50px canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. 
 
 
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
