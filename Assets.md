@@ -31,7 +31,7 @@ An electrical box that has malfunctioned that the player will need to fix in the
 
 
 - **Working Stairs (Teleporter)**  
-Player steps onto floor of stairs and they can teleported between the two levels of the ship.  
+Player steps onto floor of stairs and they can be teleported between the two levels of the ship.  
 
 
 - **Hole in the Floor in Locker Room (Teleporter)**  
