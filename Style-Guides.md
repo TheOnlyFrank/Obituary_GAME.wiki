@@ -93,9 +93,10 @@ The area is covered in snow, and has trees along the edges. A think fog/ blizzar
 **_The Research Base_**
 
 The third and final section of the game is the abandoned research base. This sheds the 80's retro-futuristic style, and goes for something much older. This section is meant to feel very old and untouched - something forgotten - compared to the futuristic feeling of the Colony Ship. 
+
 The environment should feel rusty, grimy and industrial, like it's falling apart - inspired by Silent Hill's otherworld and SIGNALIS' Nowhere.
 The technology, if any is present in this base (while maintaining that CRT look), should be distinct from that of the Colony Ship, looking less sleek - old, function over form. This should feel genuinely like a place that has been abandoned, and has been left to rot over several decades, or longer. 
-The colour palette of this section should reflect that ,and use a mix of browns and greys, with rusty oranges mixed in. 
+The colour palette of this section should reflect that, and use a mix of browns and greys, with rusty oranges mixed in. 
 
 ![pishbfxtqyr81](https://github.com/user-attachments/assets/e8a1132f-69ed-423d-bfa5-5449c9b7124a) ![e6s17gxtqyr81](https://github.com/user-attachments/assets/cb36585d-f192-4087-ab60-509598f9286a)
 ![signalis-nowhere-door](https://github.com/user-attachments/assets/3edaf92f-46db-43a1-8ff1-b9991d22dc75)
