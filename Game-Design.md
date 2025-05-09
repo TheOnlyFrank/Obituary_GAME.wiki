@@ -31,7 +31,7 @@ Single-player, low-poly graphics, isometric top-down view, puzzles, horror aspec
 
 ## Genre
 
-Obituary is a sci-fi horror game that has easy to use mechanics and can be played at the player's own pace. Right now the game is currently only for PC, but we were working to have Controller playability worked in; for the moment the Controller controls have been put off to focus more on the PC controls.
+Obituary is a sci-fi survival-horror game that has easy to use mechanics and can be played at the player's own pace. Right now the game is currently only for PC, but we were working to have Controller playability worked in; for the moment the Controller controls have been put off to focus more on the PC controls.
 
 ***
 
