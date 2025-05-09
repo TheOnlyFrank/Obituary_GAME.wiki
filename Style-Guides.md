@@ -1,6 +1,7 @@
 # Texture Style Guide
-Obituary employs low-resolution/ pixelated textures paired with the low-poly look of the game. Similar to many games on the Playstation 1, character models will use 256x256px for their textures. 
+Obituary employs low-resolution/ pixelated textures paired with the low-poly look of the game. Similar to many games on the PlayStation 1, character models will use 256x256px for their textures. 
 
+This keeps the low-resolution art style of the game, keeping it easy for the artists to create all the textures
 ![22wtocgqyjid1](https://github.com/user-attachments/assets/cf9a4853-2355-49d4-921d-bcfe9ce47c0e) ![HarryMason](https://github.com/user-attachments/assets/b781690d-842b-4840-9991-35716c5bad09)
 
 
@@ -13,11 +14,11 @@ Obituary employs low-resolution/ pixelated textures paired with the low-poly loo
 ...
 
 # UI Style Guide
-All elements of the UI are made on a 384x216 canvas, and once completed, upscaled to a 1920x1080 canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
+All elements of the UI are made on a 384x216px canvas, and once completed, upscaled to a 1920x1080px canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
 
 ![Reg](https://github.com/user-attachments/assets/ee44ca8c-7488-407f-87a9-2dd54d105640)
 
-The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been depressed. 
+The Inventory is designed to look like the interface of an old computer terminal. The inventory slots are made to look like buttons - when you hover over an item, the button looks like it has been pressed down. 
 
 ![items (4)](https://github.com/user-attachments/assets/5a09ecbe-5a24-47cd-97f1-14c56a2264d4) ![items (5)](https://github.com/user-attachments/assets/8bad8024-c4f8-488f-a90f-c4a5405ef085)
 
@@ -26,17 +27,17 @@ There are 4 areas of the inventory that are meant to resemble screens, one in th
 ![2  FINE](https://github.com/user-attachments/assets/303fcd35-44a0-4d24-b2ba-940ec3c33ccb) ![3  CAUTION](https://github.com/user-attachments/assets/afa769e1-d3f6-435b-82e4-9fa0db485d44) ![4  DANGER](https://github.com/user-attachments/assets/dc84f094-3232-4a47-819a-0e063352356a)
 
 
-The health display is on a 54x50 canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. 
+The health display is on a 54x50px canvas, and displays the health of the character through changing portraits, conveying the characters health by how they look, rather through a numerical value. 
 
 
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
 
 * Selection sprites are done on a canvas of 32x32px, to fit onto the "buttons". which serve as the inventory slots. 
 * Display sprites are done on a 158x116px canvas, fitting onto the middle display screen. When making the display sprites, it is important to not stray too close to the corners, as piece will be cut off when "displayed" on the screen.
-* Equip sprites are dones on a 54x50px canvas. As with the Display sprites, it is important to take caution of the corners.
+* Equip sprites are done on a 54x50px canvas. As with the Display sprites, it is important to take caution of the corners.
 
 
-Dialogue boxes follow the same philosophy as the inventory screen, where it is meant to look like another screen. The dialogue box is 174x60px, drawn on a 384x216 canvas, upscaled to 1920x1080, to fit with the rest of the sprites in the game. 
+Dialogue boxes follow the same philosophy as the inventory screen, where it is meant to look like another screen. The dialogue box is 174x60px, drawn on a 384x216px canvas, upscaled to 1920x1080, to fit with the rest of the sprites in the game. 
 
 ![dialogue box](https://github.com/user-attachments/assets/2bac46f1-6e3c-4cb7-a20c-10924e522b68)
 
@@ -84,7 +85,7 @@ The area is covered in snow, and has trees along the edges. A think fog/ blizzar
 
 The third and final section of the game is the abandoned research base. This sheds the 80's retro-futuristic style, and goes for something much older. This section is meant to feel very old and untouched - something forgotten - compared to the futuristic feeling of the Colony Ship. 
 The environment should feel rusty, grimy and industrial, like it's falling apart - inspired by Silent Hill's otherworld and SIGNALIS' Nowhere.
-The technology - if any is present in this base - while maintaining that crt look - should be distinct from that of the Colony Ship, looking less sleek - old, function over form. This should feel geniunely like a place that has been abandoned, and has been left to rot over several decades, or longer. 
+The technology - if any is present in this base - while maintaining that CRT look - should be distinct from that of the Colony Ship, looking less sleek - old, function over form. This should feel genuinely like a place that has been abandoned, and has been left to rot over several decades, or longer. 
 
 ![pishbfxtqyr81](https://github.com/user-attachments/assets/e8a1132f-69ed-423d-bfa5-5449c9b7124a) ![e6s17gxtqyr81](https://github.com/user-attachments/assets/cb36585d-f192-4087-ab60-509598f9286a)
 ![signalis-nowhere-door](https://github.com/user-attachments/assets/3edaf92f-46db-43a1-8ff1-b9991d22dc75)
