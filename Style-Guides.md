@@ -43,7 +43,7 @@ The third and final stage is DANGER. The player character is in critical conditi
 Inventory sprites are broken down into "Selection" sprites (sprites on the inventory bar/ select boxes), "Display" sprites (sprites that are on the display screen, when you select them) and "Equip" sprites (sprites that only display when you have that item equipped. This only applies to weapons). 
 
 * Selection sprites are done on a canvas of 32x32px, to fit onto the "buttons". which serve as the inventory slots. 
-* Display sprites are done on a 158x116px canvas, fitting onto the middle display screen. When making the display sprites, it is important to not stray too close to the corners, as piece will be cut off when "displayed" on the screen.
+* Display sprites are done on a 158x116px canvas, fitting onto the middle display screen. When making the display sprites, it is important to not stray too close to the corners, as a piece will be cut off when "displayed" on the screen.
 * Equip sprites are done on a 54x50px canvas. As with the Display sprites, it is important to take caution of the corners.
 
 
