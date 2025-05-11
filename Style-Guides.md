@@ -8,7 +8,6 @@ This keeps the low-resolution art style of the game, keeping it easy for the art
 Textures for the environment will be __x__px. Colour and feel breakdowns are expanded in the _Environment Style Guide_ section. 
 
 
-...
 # Characters/Objects Models Style Guide
 
 Obituary goes for a low-poly artstyle. As with the textures, the low poly models leave parts to the imagination of the player, while also saving time for the 3d artists. 
@@ -17,7 +16,6 @@ Character models should be between 2000 - 4000 tris. This maintains just enough 
 
 Smaller objects, such as weapons and props should generally be between 500 - 1500 tris.
 
-...
 
 # UI Style Guide
 All elements of the UI are made on a 384x216px canvas, and once completed, upscaled to a 1920x1080px canvas to be implemented into the game. All of the UI elements are designed to look like they were taken from an 80s computer terminal, complete with buttons and scan lines on the screens.  
@@ -54,7 +52,6 @@ Dialogue boxes follow the same philosophy as the inventory screen, where it is m
 ![dialogue box](https://github.com/user-attachments/assets/2bac46f1-6e3c-4cb7-a20c-10924e522b68)
 
 
-...
 
 
 # Environment Style Guide
