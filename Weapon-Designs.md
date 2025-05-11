@@ -1,5 +1,6 @@
 # Crowbar #
 
+The Crowbar is the first weapon the Player will be using as it is the first item they will pick up in the room they spawn in upon starting the game. 
 
 **3D Model**
 
