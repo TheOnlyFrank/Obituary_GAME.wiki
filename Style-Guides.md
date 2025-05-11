@@ -5,7 +5,7 @@ This keeps the low-resolution art style of the game, keeping it easy for the art
  
 ![22wtocgqyjid1](https://github.com/user-attachments/assets/cf9a4853-2355-49d4-921d-bcfe9ce47c0e) ![HarryMason](https://github.com/user-attachments/assets/b781690d-842b-4840-9991-35716c5bad09)
 
-Textures for the environment will be __x__px. Colour and feel breakdowns are expanded in the _Environment Style Guide_ section. 
+Textures for the environment will be made of 32x32px tiles, collated together to make the main bulk of the environmental textures. Colour and feel breakdowns are expanded in the _Environment Style Guide_ section. 
 
 
 # Characters/Objects Models Style Guide
