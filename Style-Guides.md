@@ -13,6 +13,9 @@ Textures for the environment will be __x__px. Colour and feel breakdowns are exp
 
 Obituary goes for a low-poly artstyle. As with the textures, the low poly models leave parts to the imagination of the player, while also saving time for the 3d artists. 
 
+Character models should be between 2000 - 4000 tris. This maintains just enough detail, while also keeping it low-resolution enough to fit within the games artstyle. 
+
+Smaller objects, such as weapons and props should generally be between 500 - 1500 tris.
 
 ...
 
