@@ -10,9 +10,11 @@ For this puzzle I was more heavily inspired by the Among Us Electrical Box puzzl
 
 
 **Location**
+
 This puzzle will be the first the player encounters as the completion of it will unlock the door to the rest of the ship.
 
 **Assets**
+
 I made a total of 6 assets for this puzzle, 4 are the 4 coloured wires, 1 is the background of the puzzle, and the other asset is multiple in one sheet of the wire ends, their mid sections and the on and off lights.
 
 ![Puzzle Background](https://github.com/user-attachments/assets/73595273-1f78-4e39-a04d-ed1802a4584f)
