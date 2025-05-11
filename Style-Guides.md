@@ -8,10 +8,10 @@ This keeps the low-resolution art style of the game, keeping it easy for the art
 Textures for the environment will be __x__px. Colour and feel breakdowns are expanded in the _Environment Style Guide_ section. 
 
 
-
-
 ...
-# Characters/Objects Style Guide
+# Characters/Objects Models Style Guide
+
+Obituary goes for a low-poly artstyle. As with the textures, the low poly models leave parts to the imagination of the player, while also saving time for the 3d artists. 
 
 
 ...
