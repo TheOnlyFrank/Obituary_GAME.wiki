@@ -20,7 +20,7 @@ abcd
 abcd
 
 ## **What would you have done differently?**
-abcd
+There's a couple things I would have done differently. First off, 
 
 
 ***
