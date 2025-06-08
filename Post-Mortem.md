@@ -47,13 +47,19 @@ abcd
 # **Chelsea (Test Lead/Design Lead)**
 
 ## **What went well?**
-abcd
+I believe setting up the level at the beginning went well, enough time was put into it where a basic model of the map was made and we were able to playtest movement around the level. I also believe that me chipping in with helping all my other team-members was a good decision on my part as well since I was able to relieve some work off of their hands and get the build in order a bit quicker. I reckon, in the end, we all communicated well with what we wanted to implement into the game and also held up with our intended aesthetic and design choices. All in all, I am incredibly happy with where the project is at right now!
 
 ## **What didn't go so well?**
-abcd
+Time management and also being stuck on one component of the game was a struggle for a majority of us. For me, I feel as though with the Wire Puzzle I could have worked on it a lot more and tried to figure out the wires not 'extruding' with the end-wire piece. That and along with the combat and moving to separate screens also factored in a lot of time being spent to try and fix them. In the end they were fixed though so that's good. The Inventory has also been a thing that has got some of us struggling and have intended to leave it for an 'over-the-break/next-semester' thing to do.
+
+Personally I reckon that I often found myself not having much to do and had to work on some things to help with the others; which isn't so bad but it also made me feel as though maybe there was something I could have done to improve our progress throughout the lead-up towards the Test-Build and Final-Build.
 
 ## **What would you have done differently?**
-abcd
+I reckon we could have used the Trello a bit better to block out sections of what needed to be done in order so that there would be more clarity and more cohesion to tell what each of us needed to work on next. 
+
+I'm not too sure if it would have worked well, but I also reckon that maybe we could have worked on the basic form of different mechanics/features, then polish them a bit later after all other basic versions of mechanics/features were implemented; I say this because it would have been interesting to see during the Test Build that, if the other mechanics/features we wanted to add were at its most basic level, along with the polished mechanics/features, how the Testers/Players would interact with our game. 
+
+Since I also reckon we were also constrained behind other units and assignments, more time could be spent on the project (I of course say this as we are now going into the break and semester 2).
 
 
 ***
