@@ -34,13 +34,13 @@ For the test build, I think instead of attempting to get the full first level in
 # **Andrew (Tech Lead)**
 
 ## **What went well?**
-abcd
+We got a build together, even though the final release for the semester doesn't reflect it due to unforeseen issues. I've learnt a lot about coding over the semester, and feel I'd be in a better place for tackling another project like this in the future as a result. I was able to persevere and trouble shoot many of the problems I've had over the semester, the biggest one being solving my enemy spasmodic rotational errors and enabling them to block player movement.
 
 ## **What didn't go so well?**
-abcd
+I spent a lot of time working on things that either didn't work (for a long time, or at all), or inefficient ways of doing things due to a lack of knowledge of how I should have done some things. An example of this would be spending 6 hours trying to get an unnecessary movement option working at the start of working on this project, another would be using different scenes and trying to implement a massively cumbersome (and ultimately non-functional) game-state-save function, rather than just using canvases for in-game pop-up screens. Unity's way of showing hierarchy and world space based coordinates also made life difficult, though in the end I was able to work around them to resolve placement and movement issues before final build submission
 
 ## **What would you have done differently?**
-abcd
+I'd have spent more time early on researching how to set things up in time and code efficient ways before getting too heavily invested in trying to amalgamate different internet-based tutorials and having issues near-constantly rearing their game-breaking heads.
 
 
 ***
