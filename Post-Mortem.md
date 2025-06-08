@@ -1,14 +1,19 @@
 # **Arnold (Producer/3D Modeller)**
 
 ## **What went well?**
-abcd
+Overall, what I think went well was how easily the designs for each aspect came along as although some parts did end up getting slightly changed. I did expect the characters to be a little harder to model but overall, I'm verry happy with how their shape came out, especially the iron man model, i am verry happy with how that one came together. keeping everyone up to date wasn't really required for me as the standups each week kept everyone in check for work output, so no one was left without work.
 
 ## **What didn't go so well?**
-abcd
+The only problem I have were with how some parts of the john model were done, as it made it a pain in my ass to paint and move for rigging. another issue was with painting the skin weights, I had an issue that appeared, that if a part of the model was left unpainted and unaffected by any part of the skeleton it would automatically be assigned to another piece of the rig near the end of the node tree. after looking for solutions online as I didn't know at the time what caused this problem, it was stated that locking the paint of the joints would fix this (it didn't), causing me to pull my hair out for days. once I figured out the issue it was easily fixed. 
+
+Another big issue that was an outside factor to the class was time management on my end. The 3 units I chose this semester caused me to prioritize other classes, meaning I didn't have as much time to work on things I wanted to.
 
 ## **What would you have done differently?**
-abcd
+As I mentioned before the main thing I would have done differently was model the characters around the idea that they were going to be rigged, as the issue without it being modeled with rigging in mind is that is caused the model to warp and bend in some joints.
 
+UVs would be completed as the model was finished as leaving them this late was a major problem for us on my part, implementing them earlier would have improved the look of the game earlier on, and probably given Charlie some "fun work to earlier".
+
+The last one I would have fixed was balancing my time easier throughout the semester and checking the workload of each class before I chose them.
 
 ***
 # **Charlie (Art Lead)**
