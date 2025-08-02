@@ -1,5 +1,5 @@
 # Texture Style Guide
-Obituary employs low-resolution/ pixelated textures paired with the low-poly look of the game. Similar to many games on the PlayStation 1, character models will use 256x256px for their textures. 
+Obituary employs low-resolution/ pixelated textures paired with the low-poly look of the game. Similar to many games on the PlayStation 1, character models will use 128x128px for their textures. 
 
 This keeps the low-resolution art style of the game, keeping it easy for the artists to create all the textures, while also providing an uneasy feeling for the player as their mind fills in the gaps of the low-resolution textures, leaving some parts to the imagination of the player. 
  
