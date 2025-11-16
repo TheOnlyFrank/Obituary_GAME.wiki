@@ -1,6 +1,5 @@
-# The creation of The Men of Iron
+# The Creation of The Men of Iron
 
-***
 
 The Men of Iron are the first enemy you will encounter in the game. They are the bulk of the maintenance workers of the ship, operating while the occupants are in cryosleep, as the ship speeds towards its destination. They were designed with this maintenace directive in mind.
 
@@ -25,3 +24,27 @@ The Men of Iron are meant to tower over the player, giving them a menacing and s
 
 **Model Rigged**
 ![Enemy_Complete_Turnaround_Bones](https://github.com/user-attachments/assets/75ca455d-3700-4147-825b-141209803e6e)
+
+
+***
+
+# The Creation of The Mantis
+
+
+The Mantis' are the second enemies you will encounter in the game. They are an alien species that have made the abandoned research station their home. 
+
+The main idea was to have a short and small enemy that would swarm the player, a contrast to the tall and imposing Men of Iron. The double jointed arms were designed to further push that alien look, combind with a bug like face. 
+The aliens went through mutliple different designs and variations, originally exploring a wide range of designs from tall , stalker like enemies, to smaller bugs. 
+
+The idea was chosen amognst the team to have the enemies be small, so that they could swarm the player. based off this gameplay, the small insect and the mantis designs were chosen to variate on. 
+Eventually, the team settled on the Mantis design. 
+
+Their colour palette went through different variations, however a white/ bone colour was chosen, as the idea was that they would be able to blend into the snow when they were outside, something that they would have feasably evolved. 
+
+**Variations**
+<img width="1500" height="1867" alt="1  Variations and Colours" src="https://github.com/user-attachments/assets/7fcf934d-2bcd-4911-9572-458b10fb04e1" />
+
+
+
+**Turn Around**
+<img width="1300" height="655" alt="2  Alien Turn around" src="https://github.com/user-attachments/assets/3ebcb587-a197-44f3-b5b2-ea474bd4464a" />
