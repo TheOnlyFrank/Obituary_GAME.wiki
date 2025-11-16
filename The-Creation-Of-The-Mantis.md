@@ -9,9 +9,13 @@ Eventually, the team settled on the Mantis design.
 Their colour palette went through different variations, however a white/ bone colour was chosen, as the idea was that they would be able to blend into the snow when they were outside, something that they would have feasably evolved. 
 
 **Variations**
-<img width="4535" height="5644" alt="1  Variations and Colours" src="https://github.com/user-attachments/assets/d0d0ec7b-b0da-486c-b34c-4a26237f87cc" />
+<img width="1500" height="1867" alt="1  Variations and Colours" src="https://github.com/user-attachments/assets/1e8f9924-aa36-412c-b42d-691476c2f338" />
+
+
 
 
 
 **Turn Around**
-<img width="2300" height="1158" alt="Alien Turn around low res" src="https://github.com/user-attachments/assets/5c970d53-7de9-4560-bd86-98c99cd7fa2e" />
+<img width="1300" height="655" alt="2  Alien Turn around" src="https://github.com/user-attachments/assets/0cf676a4-a944-460d-8260-23a57267a8ca" />
+
+
